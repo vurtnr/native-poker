@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#181216" />
+    <title>黑桃俱乐部</title>
+    <link rel="icon" href="/assets/mark.png" type="image/png" />
+    <link rel="stylesheet" href="/src/ui/club.css" />
+  </head>
+  <body>
+    <main class="club">
+      <header class="club-header">
+        <div class="identity">
+          <span class="suit" aria-hidden="true"></span>
+          <h1>黑桃俱乐部</h1>
+        </div>
+        <div class="controls" aria-label="场景控制">
+          <button id="motion" type="button" disabled>暂停</button>
+          <button id="labels" type="button" aria-pressed="true" disabled>名签</button>
+          <button id="debug" type="button" aria-pressed="false" aria-keyshortcuts="F1" disabled>调试</button>
+        </div>
+      </header>
+      <section id="app" class="scene" aria-label="俱乐部三维场景" aria-busy="true">
+        <p id="loading" role="status">正在点亮俱乐部…</p>
+      </section>
+      <footer class="club-footer">
+        <p id="table-status">牌桌准备中</p>
+        <ul id="cast" aria-label="角色阵容"></ul>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

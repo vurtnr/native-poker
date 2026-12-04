@@ -1,0 +1,51 @@
+import { expect, test } from '@playwright/test';
+
+test('renders the club, advances a hand, and exposes keyboard and pause controls', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
+  await page.goto('/');
+  await expect(page.locator('#app')).toHaveAttribute('aria-busy', 'false');
+  await expect(page.getByRole('img', { name: '扑克俱乐部三维场景' })).toBeVisible();
+  await expect(page.locator('#cast li')).toHaveText(['陈俊彦', '董杰', '冯杰', '包昊人', '老焦', '波多野结衣', '淫淫']);
+  await expect(page.locator('#actor-tags').getByText('淫淫', { exact: true })).toBeVisible();
+  const dealer = page.locator('#actor-tags').getByText('波多野结衣', { exact: true });
+  await expect(dealer).toBeVisible();
+  const dealerStation = await dealer.boundingBox();
+  await expect(page.locator('#table-status')).toHaveText('牌桌 · 翻牌', { timeout: 30000 });
+  expect(await dealer.boundingBox()).toEqual(dealerStation);
+  await page.screenshot({ path: 'test-results/club-desktop.png' });
+  await page.keyboard.press('F1');
+  await expect(page.getByRole('button', { name: '调试' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.palette-controls input')).toHaveCount(6);
+  await page.keyboard.press('F1');
+  await page.getByRole('button', { name: '名签' }).click();
+  await expect(page.getByRole('button', { name: '名签' })).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('#actor-tags')).toBeHidden();
+  await page.getByRole('button', { name: '暂停' }).click();
+  await expect(page.getByRole('button', { name: '继续' })).toBeVisible();
+  await page.getByRole('button', { name: '继续' }).click();
+  await expect(page.getByRole('button', { name: '暂停' })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('fits the scene on a narrow screen with reduced motion', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await expect(page.getByRole('button', { name: '继续' })).toBeVisible();
+  const canvas = page.locator('#app canvas');
+  await expect(canvas).toBeVisible();
+  const bounds = await canvas.boundingBox();
+  expect(bounds!.width).toBeLessThanOrEqual(390);
+  expect(bounds!.width / bounds!.height).toBeCloseTo(16 / 9, 1);
+  const mascot = page.locator('#actor-tags').getByText('淫淫', { exact: true });
+  await expect(mascot).toBeVisible();
+  const position = await mascot.boundingBox();
+  expect(position!.x).toBeGreaterThan(bounds!.x);
+  expect(position!.y).toBeGreaterThan(bounds!.y);
+  expect(position!.x + position!.width).toBeLessThan(bounds!.x + bounds!.width);
+  await page.mouse.move(bounds!.x + bounds!.width - 10, bounds!.y + 10);
+  await expect.poll(() => mascot.boundingBox()).toEqual(position);
+  await page.screenshot({ path: 'test-results/club-mobile.png' });
+});

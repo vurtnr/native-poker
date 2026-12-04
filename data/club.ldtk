@@ -1,0 +1,6140 @@
+{
+  "__header__": {
+    "fileType": "LDtk Project JSON",
+    "app": "LDtk",
+    "doc": "https://ldtk.io/json",
+    "schema": "https://ldtk.io/files/JSON_SCHEMA.json",
+    "appVersion": "1.5.3"
+  },
+  "iid": "c10b0000-0000-4000-8000-000000000000",
+  "dummyWorldIid": "c10b0000-0000-4000-8000-000000000003",
+  "jsonVersion": "1.5.3",
+  "appBuildId": 473702,
+  "nextUid": 31,
+  "identifierStyle": "Capitalize",
+  "worldLayout": "Free",
+  "worldGridWidth": 640,
+  "worldGridHeight": 360,
+  "defaultLevelWidth": 640,
+  "defaultLevelHeight": 360,
+  "defaultGridSize": 4,
+  "defaultEntityWidth": 8,
+  "defaultEntityHeight": 8,
+  "defaultPivotX": 0,
+  "defaultPivotY": 0,
+  "bgColor": "#201820",
+  "defaultLevelBgColor": "#211820",
+  "externalLevels": false,
+  "minifyJson": false,
+  "simplifiedExport": false,
+  "exportTiled": false,
+  "exportLevelBg": true,
+  "imageExportMode": "None",
+  "levelNamePattern": "Club_%idx",
+  "backupLimit": 10,
+  "backupOnSave": false,
+  "customCommands": [],
+  "flags": [],
+  "toc": [],
+  "worlds": [],
+  "defs": {
+    "layers": [
+      {
+        "__type": "Entities",
+        "identifier": "Entities",
+        "type": "Entities",
+        "uid": 2,
+        "gridSize": 4,
+        "displayOpacity": 1,
+        "inactiveOpacity": 0.45,
+        "hideInList": false,
+        "hideFieldsWhenInactive": false,
+        "canSelectWhenInactive": true,
+        "renderInWorldView": true,
+        "guideGridWid": 0,
+        "guideGridHei": 0,
+        "pxOffsetX": 0,
+        "pxOffsetY": 0,
+        "parallaxFactorX": 0,
+        "parallaxFactorY": 0,
+        "parallaxScaling": true,
+        "requiredTags": [],
+        "excludedTags": [],
+        "uiFilterTags": [],
+        "useAsyncRender": false,
+        "intGridValues": [],
+        "intGridValuesGroups": [],
+        "autoRuleGroups": [],
+        "tilePivotX": 0,
+        "tilePivotY": 0
+      }
+    ],
+    "entities": [
+      {
+        "identifier": "Zone",
+        "uid": 10,
+        "tags": [],
+        "exportToToc": false,
+        "allowOutOfBounds": false,
+        "width": 260,
+        "height": 140,
+        "resizableX": true,
+        "resizableY": true,
+        "keepAspectRatio": false,
+        "tileOpacity": 1,
+        "fillOpacity": 0.15,
+        "lineOpacity": 0.66,
+        "hollow": true,
+        "color": "#CA9959",
+        "renderMode": "Rectangle",
+        "showName": true,
+        "tileRenderMode": "FitInside",
+        "nineSliceBorders": [],
+        "maxCount": 0,
+        "limitScope": "PerWorld",
+        "limitBehavior": "MoveLastOne",
+        "pivotX": 0,
+        "pivotY": 0,
+        "fieldDefs": [
+          {
+            "identifier": "zid",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 11,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "name",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 12,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          }
+        ]
+      },
+      {
+        "identifier": "Obstacle",
+        "uid": 13,
+        "tags": [],
+        "exportToToc": false,
+        "allowOutOfBounds": false,
+        "width": 214,
+        "height": 40,
+        "resizableX": true,
+        "resizableY": true,
+        "keepAspectRatio": false,
+        "tileOpacity": 1,
+        "fillOpacity": 0.15,
+        "lineOpacity": 0.66,
+        "hollow": true,
+        "color": "#AC5861",
+        "renderMode": "Rectangle",
+        "showName": true,
+        "tileRenderMode": "FitInside",
+        "nineSliceBorders": [],
+        "maxCount": 0,
+        "limitScope": "PerWorld",
+        "limitBehavior": "MoveLastOne",
+        "pivotX": 0,
+        "pivotY": 0,
+        "fieldDefs": [
+          {
+            "identifier": "oid",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 14,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          }
+        ]
+      },
+      {
+        "identifier": "Anchor",
+        "uid": 15,
+        "tags": [],
+        "exportToToc": false,
+        "allowOutOfBounds": false,
+        "width": 8,
+        "height": 8,
+        "resizableX": false,
+        "resizableY": false,
+        "keepAspectRatio": false,
+        "tileOpacity": 1,
+        "fillOpacity": 0.15,
+        "lineOpacity": 0.66,
+        "hollow": false,
+        "color": "#67B884",
+        "renderMode": "Rectangle",
+        "showName": true,
+        "tileRenderMode": "FitInside",
+        "nineSliceBorders": [],
+        "maxCount": 0,
+        "limitScope": "PerWorld",
+        "limitBehavior": "MoveLastOne",
+        "pivotX": 0,
+        "pivotY": 0,
+        "fieldDefs": [
+          {
+            "identifier": "aid",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 16,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "zone",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 17,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "capacity",
+            "__type": "Int",
+            "type": "F_Int",
+            "uid": 18,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "facing",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 19,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "activity",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 20,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "edges",
+            "__type": "Array<String>",
+            "type": "F_String",
+            "uid": 21,
+            "isArray": true,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          }
+        ]
+      },
+      {
+        "identifier": "Waypoint",
+        "uid": 22,
+        "tags": [],
+        "exportToToc": false,
+        "allowOutOfBounds": false,
+        "width": 8,
+        "height": 8,
+        "resizableX": false,
+        "resizableY": false,
+        "keepAspectRatio": false,
+        "tileOpacity": 1,
+        "fillOpacity": 0.15,
+        "lineOpacity": 0.66,
+        "hollow": false,
+        "color": "#4FA8BB",
+        "renderMode": "Rectangle",
+        "showName": true,
+        "tileRenderMode": "FitInside",
+        "nineSliceBorders": [],
+        "maxCount": 0,
+        "limitScope": "PerWorld",
+        "limitBehavior": "MoveLastOne",
+        "pivotX": 0,
+        "pivotY": 0,
+        "fieldDefs": [
+          {
+            "identifier": "wid",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 23,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "edges",
+            "__type": "Array<String>",
+            "type": "F_String",
+            "uid": 24,
+            "isArray": true,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          }
+        ]
+      },
+      {
+        "identifier": "Light",
+        "uid": 25,
+        "tags": [],
+        "exportToToc": false,
+        "allowOutOfBounds": false,
+        "width": 8,
+        "height": 8,
+        "resizableX": false,
+        "resizableY": false,
+        "keepAspectRatio": false,
+        "tileOpacity": 1,
+        "fillOpacity": 0.15,
+        "lineOpacity": 0.66,
+        "hollow": false,
+        "color": "#DDC57B",
+        "renderMode": "Rectangle",
+        "showName": true,
+        "tileRenderMode": "FitInside",
+        "nineSliceBorders": [],
+        "maxCount": 0,
+        "limitScope": "PerWorld",
+        "limitBehavior": "MoveLastOne",
+        "pivotX": 0,
+        "pivotY": 0,
+        "fieldDefs": [
+          {
+            "identifier": "lid",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 26,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "color",
+            "__type": "Color",
+            "type": "F_Color",
+            "uid": 27,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "radius",
+            "__type": "Float",
+            "type": "F_Float",
+            "uid": 28,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "intensity",
+            "__type": "Float",
+            "type": "F_Float",
+            "uid": 29,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          },
+          {
+            "identifier": "flicker",
+            "__type": "String",
+            "type": "F_String",
+            "uid": 30,
+            "isArray": false,
+            "canBeNull": false,
+            "editorDisplayMode": "Hidden",
+            "editorDisplayScale": 1,
+            "editorDisplayPos": "Above",
+            "editorLinkStyle": "CurvedArrow",
+            "editorAlwaysShow": false,
+            "editorShowInWorld": true,
+            "editorCutLongValues": true,
+            "useForSmartColor": false,
+            "exportToToc": false,
+            "searchable": false,
+            "symmetricalRef": false,
+            "autoChainRef": false,
+            "allowOutOfLevelRef": true,
+            "allowedRefs": "OnlySame",
+            "allowedRefTags": []
+          }
+        ]
+      }
+    ],
+    "tilesets": [],
+    "enums": [],
+    "externalEnums": [],
+    "levelFields": []
+  },
+  "levels": [
+    {
+      "identifier": "Club",
+      "uid": 1,
+      "iid": "c10b0000-0000-4000-8000-000000000001",
+      "worldX": 0,
+      "worldY": 0,
+      "worldDepth": 0,
+      "pxWid": 640,
+      "pxHei": 360,
+      "__bgColor": "#211820",
+      "__smartColor": "#CA9959",
+      "bgRelPath": "../public/assets/bg.png",
+      "bgPos": "Unscaled",
+      "bgPivotX": 0,
+      "bgPivotY": 0,
+      "__bgPos": {
+        "topLeftPx": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "cropRect": [
+          0,
+          0,
+          640,
+          360
+        ]
+      },
+      "useAutoIdentifier": false,
+      "fieldInstances": [],
+      "__neighbours": [],
+      "layerInstances": [
+        {
+          "__identifier": "Entities",
+          "__type": "Entities",
+          "__cWid": 160,
+          "__cHei": 90,
+          "__gridSize": 4,
+          "__opacity": 1,
+          "__pxTotalOffsetX": 0,
+          "__pxTotalOffsetY": 0,
+          "iid": "c10b0000-0000-4000-8000-000000000002",
+          "levelId": 1,
+          "layerDefUid": 2,
+          "pxOffsetX": 0,
+          "pxOffsetY": 0,
+          "visible": true,
+          "optionalRules": [],
+          "seed": 0,
+          "intGridCsv": [],
+          "autoLayerTiles": [],
+          "gridTiles": [],
+          "entityInstances": [
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                75,
+                41
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000100",
+              "defUid": 10,
+              "px": [
+                300,
+                165
+              ],
+              "width": 260,
+              "height": 140,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "牌桌",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "牌桌"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                60,
+                7
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000101",
+              "defUid": 10,
+              "px": [
+                240,
+                30
+              ],
+              "width": 280,
+              "height": 65,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "吧台",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "吧台"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                15,
+                4
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000102",
+              "defUid": 10,
+              "px": [
+                60,
+                18
+              ],
+              "width": 90,
+              "height": 70,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "board",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "board"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "公告板",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "公告板"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                5,
+                72
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000103",
+              "defUid": 10,
+              "px": [
+                20,
+                290
+              ],
+              "width": 50,
+              "height": 60,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "entry",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "entry"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "入口门厅",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "入口门厅"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                22,
+                60
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000104",
+              "defUid": 10,
+              "px": [
+                90,
+                240
+              ],
+              "width": 140,
+              "height": 85,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "休息区",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "休息区"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Zone",
+              "__grid": [
+                138,
+                7
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#CA9959",
+              "iid": "c10b0000-0000-4000-8000-000000000105",
+              "defUid": 10,
+              "px": [
+                555,
+                30
+              ],
+              "width": 70,
+              "height": 75,
+              "fieldInstances": [
+                {
+                  "__identifier": "zid",
+                  "__value": "cashier",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 11,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "name",
+                  "__value": "筹码兑换处",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 12,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "筹码兑换处"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                80,
+                53
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000106",
+              "defUid": 13,
+              "px": [
+                323,
+                215
+              ],
+              "width": 214,
+              "height": 40,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "table-long",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "table-long"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                85,
+                48
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000107",
+              "defUid": 13,
+              "px": [
+                343,
+                194
+              ],
+              "width": 174,
+              "height": 82,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "table-mid",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "table-mid"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                94,
+                44
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000108",
+              "defUid": 13,
+              "px": [
+                377,
+                178
+              ],
+              "width": 106,
+              "height": 114,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "table-core",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "table-core"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                60,
+                7
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000109",
+              "defUid": 13,
+              "px": [
+                240,
+                30
+              ],
+              "width": 280,
+              "height": 40,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "bar-counter",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar-counter"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                15,
+                4
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000110",
+              "defUid": 13,
+              "px": [
+                60,
+                18
+              ],
+              "width": 90,
+              "height": 42,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "board-wall",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "board-wall"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                23,
+                61
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000111",
+              "defUid": 13,
+              "px": [
+                95,
+                245
+              ],
+              "width": 130,
+              "height": 50,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "sofas",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sofas"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Obstacle",
+              "__grid": [
+                138,
+                7
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#AC5861",
+              "iid": "c10b0000-0000-4000-8000-000000000112",
+              "defUid": 13,
+              "px": [
+                555,
+                30
+              ],
+              "width": 70,
+              "height": 55,
+              "fieldInstances": [
+                {
+                  "__identifier": "oid",
+                  "__value": "cashier-counter",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 14,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier-counter"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                107,
+                79
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000113",
+              "defUid": 15,
+              "px": [
+                430,
+                319
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat0",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp11"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                97,
+                74
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000114",
+              "defUid": 15,
+              "px": [
+                388,
+                299
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat1",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp11"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                80,
+                67
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000115",
+              "defUid": 15,
+              "px": [
+                323,
+                269
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat2",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp14"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                77,
+                55
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000116",
+              "defUid": 15,
+              "px": [
+                308,
+                223
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat3",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "right",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "right"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp10"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                87,
+                45
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000117",
+              "defUid": 15,
+              "px": [
+                350,
+                183
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat4",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "down",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "down"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp6"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                127,
+                45
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000118",
+              "defUid": 15,
+              "px": [
+                510,
+                183
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat5",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat5"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "down",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "down"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp8"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                138,
+                55
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000119",
+              "defUid": 15,
+              "px": [
+                552,
+                223
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat6",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat6"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "left",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "left"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp12"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                134,
+                67
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000120",
+              "defUid": 15,
+              "px": [
+                537,
+                269
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat7",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat7"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp12"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                118,
+                74
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000121",
+              "defUid": 15,
+              "px": [
+                472,
+                299
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "seat8",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat8"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "sit-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sit-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp11"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                107,
+                42
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000122",
+              "defUid": 15,
+              "px": [
+                430,
+                170
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "dealer",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "dealer"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "poker-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "poker-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "down",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "down"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "deal-at-table",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "deal-at-table"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp7"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                72,
+                24
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000123",
+              "defUid": 15,
+              "px": [
+                290,
+                98
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "stool0",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "stand-at-bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stand-at-bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp5"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                95,
+                24
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000124",
+              "defUid": 15,
+              "px": [
+                380,
+                98
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "stool1",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "stand-at-bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stand-at-bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp6"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                117,
+                24
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000125",
+              "defUid": 15,
+              "px": [
+                470,
+                98
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "stool2",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "stand-at-bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stand-at-bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp7"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                132,
+                16
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000126",
+              "defUid": 15,
+              "px": [
+                530,
+                66
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "bartender",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bartender"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "down",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "down"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "stand-at-bar",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stand-at-bar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp8"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                21,
+                23
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000127",
+              "defUid": 15,
+              "px": [
+                85,
+                92
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "read0",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "board",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "board"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "read-board",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read-board"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp3"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                31,
+                23
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000128",
+              "defUid": 15,
+              "px": [
+                125,
+                92
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "read1",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "board",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "board"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "read-board",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read-board"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp3"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                14,
+                86
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000129",
+              "defUid": 15,
+              "px": [
+                57,
+                344
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "entry",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "entry"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "entry",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "entry"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                30,
+                75
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000130",
+              "defUid": 15,
+              "px": [
+                120,
+                302
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "sofa0",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sofa0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp1"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                47,
+                75
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000131",
+              "defUid": 15,
+              "px": [
+                190,
+                302
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "sofa1",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sofa1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp1"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                40,
+                82
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000132",
+              "defUid": 15,
+              "px": [
+                160,
+                328
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "loungeStand",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "loungeStand"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "lounge",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp1"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Anchor",
+              "__grid": [
+                146,
+                27
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#67B884",
+              "iid": "c10b0000-0000-4000-8000-000000000133",
+              "defUid": 15,
+              "px": [
+                585,
+                110
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "aid",
+                  "__value": "cashier",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 16,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "zone",
+                  "__value": "cashier",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 17,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "capacity",
+                  "__value": 1,
+                  "__type": "Int",
+                  "__tile": null,
+                  "defUid": 18,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "facing",
+                  "__value": "up",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 19,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "up"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "activity",
+                  "__value": "cashier",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 20,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp8"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 21,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                11,
+                62
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000134",
+              "defUid": 22,
+              "px": [
+                45,
+                250
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp0",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp13",
+                    "entry"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "entry"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                40,
+                83
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000135",
+              "defUid": 22,
+              "px": [
+                160,
+                335
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp1",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp11",
+                    "wp14",
+                    "sofa0",
+                    "sofa1",
+                    "loungeStand"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sofa0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "sofa1"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "loungeStand"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                17,
+                40
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000136",
+              "defUid": 22,
+              "px": [
+                70,
+                160
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp2",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp8",
+                    "wp10",
+                    "wp11",
+                    "wp13"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                26,
+                30
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000137",
+              "defUid": 22,
+              "px": [
+                105,
+                120
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp3",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp8",
+                    "wp10",
+                    "wp13",
+                    "wp14",
+                    "read0",
+                    "read1"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "read1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                50,
+                37
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000138",
+              "defUid": 22,
+              "px": [
+                200,
+                150
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp4",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp3",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp8",
+                    "wp10",
+                    "wp13",
+                    "wp14"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                70,
+                30
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000139",
+              "defUid": 22,
+              "px": [
+                280,
+                120
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp5",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp6",
+                    "wp7",
+                    "wp8",
+                    "wp10",
+                    "wp13",
+                    "wp14",
+                    "stool0"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                90,
+                30
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000140",
+              "defUid": 22,
+              "px": [
+                360,
+                120
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp6",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp7",
+                    "wp8",
+                    "wp10",
+                    "wp13",
+                    "seat4",
+                    "stool1"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                110,
+                30
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000141",
+              "defUid": 22,
+              "px": [
+                440,
+                120
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp7",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp8",
+                    "wp9",
+                    "wp13",
+                    "dealer",
+                    "stool2"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp9"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "dealer"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "stool2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                140,
+                37
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000142",
+              "defUid": 22,
+              "px": [
+                560,
+                150
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp8",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp9",
+                    "wp12",
+                    "seat5",
+                    "bartender",
+                    "cashier"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp9"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bartender"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                150,
+                58
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000143",
+              "defUid": 22,
+              "px": [
+                600,
+                235
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp9",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp9"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp7",
+                    "wp8",
+                    "wp11",
+                    "wp12"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                72,
+                58
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000144",
+              "defUid": 22,
+              "px": [
+                290,
+                235
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp10",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp13",
+                    "wp14",
+                    "seat3"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat3"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                107,
+                83
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000145",
+              "defUid": 22,
+              "px": [
+                430,
+                335
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp11",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp1",
+                    "wp2",
+                    "wp9",
+                    "wp12",
+                    "wp13",
+                    "wp14",
+                    "seat0",
+                    "seat1",
+                    "seat8"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp9"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat1"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat8"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                143,
+                63
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000146",
+              "defUid": 22,
+              "px": [
+                575,
+                255
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp12",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp12"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp8",
+                    "wp9",
+                    "wp11",
+                    "seat6",
+                    "seat7"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp8"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp9"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat7"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                50,
+                52
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000147",
+              "defUid": 22,
+              "px": [
+                200,
+                210
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp13",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp0",
+                    "wp2",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp6",
+                    "wp7",
+                    "wp10",
+                    "wp11",
+                    "wp14"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp0"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp2"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp6"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp7"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Waypoint",
+              "__grid": [
+                75,
+                76
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#4FA8BB",
+              "iid": "c10b0000-0000-4000-8000-000000000148",
+              "defUid": 22,
+              "px": [
+                300,
+                305
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "wid",
+                  "__value": "wp14",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 23,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp14"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "edges",
+                  "__value": [
+                    "wp1",
+                    "wp3",
+                    "wp4",
+                    "wp5",
+                    "wp10",
+                    "wp11",
+                    "wp13",
+                    "seat2"
+                  ],
+                  "__type": "Array<String>",
+                  "__tile": null,
+                  "defUid": 24,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp1"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp3"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp4"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp5"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp10"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp11"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "wp13"
+                      ]
+                    },
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "seat2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                75,
+                13
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000149",
+              "defUid": 25,
+              "px": [
+                300,
+                55
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "bar-l",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar-l"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#FFB060",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        16756832
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 95,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        95
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.9,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.9
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "candle",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "candle"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                112,
+                13
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000150",
+              "defUid": 25,
+              "px": [
+                450,
+                55
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "bar-r",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "bar-r"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#FFB060",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        16756832
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 95,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        95
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.9,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.9
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "candle",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "candle"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                107,
+                58
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000151",
+              "defUid": 25,
+              "px": [
+                430,
+                235
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "table-spot",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "table-spot"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#E8FFE8",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        15269864
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 140,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        140
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 1,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "none",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "none"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                37,
+                10
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000152",
+              "defUid": 25,
+              "px": [
+                150,
+                42
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "neon-magenta",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "neon-magenta"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#FF40C0",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        16728256
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 75,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        75
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.85,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.85
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "neon",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "neon"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                140,
+                30
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000153",
+              "defUid": 25,
+              "px": [
+                560,
+                120
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "neon-cyan",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "neon-cyan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#40E0FF",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        4251903
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 75,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        75
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.85,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.85
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "neon",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "neon"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                11,
+                75
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000154",
+              "defUid": 25,
+              "px": [
+                45,
+                300
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "entry-l",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "entry-l"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#FFC080",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        16760960
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 65,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        65
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.5,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.5
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "none",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "none"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                40,
+                71
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000155",
+              "defUid": 25,
+              "px": [
+                160,
+                285
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "lounge-l",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "lounge-l"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#FFA060",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        16752736
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 85,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        85
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.6,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.6
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "candle",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "candle"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "__identifier": "Light",
+              "__grid": [
+                146,
+                15
+              ],
+              "__pivot": [
+                0,
+                0
+              ],
+              "__tags": [],
+              "__tile": null,
+              "__smartColor": "#DDC57B",
+              "iid": "c10b0000-0000-4000-8000-000000000156",
+              "defUid": 25,
+              "px": [
+                585,
+                60
+              ],
+              "width": 8,
+              "height": 8,
+              "fieldInstances": [
+                {
+                  "__identifier": "lid",
+                  "__value": "cashier-l",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 26,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "cashier-l"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "color",
+                  "__value": "#E0F0FF",
+                  "__type": "Color",
+                  "__tile": null,
+                  "defUid": 27,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Int",
+                      "params": [
+                        14741759
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "radius",
+                  "__value": 65,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 28,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        65
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "intensity",
+                  "__value": 0.7,
+                  "__type": "Float",
+                  "__tile": null,
+                  "defUid": 29,
+                  "realEditorValues": [
+                    {
+                      "id": "V_Float",
+                      "params": [
+                        0.7
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "__identifier": "flicker",
+                  "__value": "none",
+                  "__type": "String",
+                  "__tile": null,
+                  "defUid": 30,
+                  "realEditorValues": [
+                    {
+                      "id": "V_String",
+                      "params": [
+                        "none"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
